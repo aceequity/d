@@ -1,0 +1,6 @@
+{
+  "name": "Pelican Bay Pools",
+  "description": "Glendale & Greater Phoenix residential pool maintenance, equipment repair, variable-speed pump upgrades, heater service, and smart automation since 2008. ROC# 268548.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
